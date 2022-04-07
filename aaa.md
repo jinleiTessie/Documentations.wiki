@@ -1,1 +1,1 @@
-aaaa
+$\frac{x+y}{y+z}$
